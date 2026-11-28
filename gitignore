@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+# Base de datos vectorial que ChromaDB crea al ejecutar el servidor
+chroma_data/
+# Archivos descargados desde el cliente de consulta
+descargas/
